@@ -2,7 +2,7 @@ Backend engineer working on distributed systems and video streaming.
 
 ## Highlights
 
-* Creator of [gonotify](https://github.com/illarion/gonotify), a Go inotify wrapper. [Tailscale](https://tailscale.com/) uses it in `tailscaled` to watch `/etc/resolv.conf` for DNS changes ([source](https://github.com/tailscale/tailscale/blob/main/feature/linuxdnsfight/linuxdnsfight.go)).
+* Creator of [gonotify](https://github.com/illarion/gonotify), a Go inotify wrapper.
 * One of the maintainers of [gobetween](https://gobetween.io/), an open-source L4 load balancer in Go.
 * Built and maintain [BrokenBeats](https://brokenbeats.net), an online radio platform. Go, FFmpeg, Docker.
 

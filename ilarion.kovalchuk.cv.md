@@ -13,7 +13,7 @@ author: "Senior Software Engineer / Team Leader"
 
 ## Summary
 
-Backend engineer and team lead. Most recently at Teradek, on the cloud side of live video production. Author of gonotify, a Go inotify wrapper Tailscale uses in `tailscaled`. One of the maintainers of gobetween, an open-source load balancer in Go. Also run brokenbeats.net, an online radio I built and maintain.
+Backend engineer and team lead. Ten years at Teradek on the cloud side of live video production, now as an independent contractor on Teradek Core. Available for a retainer of 30–40 hours a month: architecture, backend and low-latency transport for live video, Go services. Author of gonotify, a Go inotify wrapper. One of the maintainers of gobetween, an open-source load balancer in Go. Also run brokenbeats.net, an online radio I built and maintain.
 
 ---
 
@@ -32,7 +32,9 @@ Backend engineer and team lead. Most recently at Teradek, on the cloud side of l
 
 ### **Teradek**
 **Senior Software Engineer / Team Leader**
-*June 2016 – October 2025*
+*June 2016 – now*
+
+- Employee until October 2025, independent contractor since November 2025: backend for Teradek Core, the cloud control plane for Teradek devices.
 
 - Backend for CoreCloud and Teradek TV — live video ingest, stream routing, session handling.
 - Node.js and Go services, Redis for sessions, MongoDB for metadata.
@@ -54,7 +56,6 @@ Backend engineer and team lead. Most recently at Teradek, on the cloud side of l
 *May 2018 – present*
 
 - Small Go wrapper around Linux inotify.
-- Used by Tailscale in `tailscaled` to watch `/etc/resolv.conf` for DNS changes.
 
 ---
 
